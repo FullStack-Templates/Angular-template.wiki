@@ -1,4 +1,4 @@
-# Angular Options
+# Angular Hosting Options
 
 This project has been configured to be hosted as either:
 1. A GitHub Pages site
