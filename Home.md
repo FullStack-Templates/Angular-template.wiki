@@ -18,7 +18,7 @@ foo@bar:~$: npm install
 foo@bar:~$: npm run build-prod-github-pages
 ```
 
-This should create a `docs` folder with all the required files. Merge the file to the `master' branch
+This should create a `docs` folder with all the required files. Commit the files in the `docs` folder and merge to the `master' branch
 
 ### Publish the application
 
