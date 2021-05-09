@@ -1,8 +1,8 @@
 # Angular Options
 
 This project has been configured to be hosted as either:
-1. GitHub Pages
-2. A S3 bucket
+1. A GitHub Pages site
+2. A static website in a S3 bucket
 
 # GitHub Pages
 To host this project as a GitHub Pages website, follow the below steps:
