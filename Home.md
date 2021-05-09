@@ -35,5 +35,7 @@ To host Angular as a static website on Amazon S3, please follow the below steps:
   Please reference [Official GitHub Secrets Documentation](https://docs.github.com/en/actions/reference/encrypted-secrets#creating-encrypted-secrets-for-a-repository) for guidance
 * Step 4. Update the bucket policy with your S3 bucket name
 The policy document can be located under the `.github/workflows` folder. Edit the `policy.json` file and replace line#12 with the name of your S3 bucket
+* Step 5. Edit the `deploy.yml` file to update the S3 bucket each time you merge new code into the `master` or `main` branch
+The `deploy.yml` file can be located under the  `.github/workflows` folder.  Edit lines 38 - 42 and replace `my-angular-template` with the name of your S3 bucket
 * Merge the code into the `master` or `main` branch by opening a new PR request. Once the PR request has been merged, the GitHub Actions workflow will launch and deploy the application to your S3 bucket
 
