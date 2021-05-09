@@ -20,4 +20,8 @@ foo@bar:~$: npm run build-prod-github-pages
 
 This should create a `docs` folder with all the required files. Merge the file to the `master' branch
 
+### Publish the application
+
+Follow the instructions mentioned [here](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-your-github-pages-site-from-a-docs-folder-on-your-master-branch) to deploy the application to GitHub Pages. Please choose the `master` or `main` branch for step#4
+
 
