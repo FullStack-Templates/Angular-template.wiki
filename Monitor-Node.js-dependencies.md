@@ -1,6 +1,6 @@
 ## Monitoring Node.js dependencies
 
-We use [David](https://david-dm.org/) to get an overview of the project's dependencies, the version it uses and the latest available, so that you can quickly see what's drifting
+This project uses [David](https://david-dm.org/) to get an overview of the project's dependencies, the version it uses and the latest available, so that you can quickly see what's drifting
 
 To configure this badge, follow the below steps:
 * Open up the `blueprint.json` file in the root of this repository
