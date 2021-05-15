@@ -45,8 +45,8 @@ Your website should now be available at `http://{bucket-name}.s3-website-{aws-re
 # Configure Auth0
 * Step 1: Please see [this document](https://www.todaystechnology.org/post/part-2-a-responsive-angular-app-with-openid-connect) on how to register the Angular application with Auth0
 * Step 2: As per the above documentation, update the 
-    * Allowed Callback URLs in Auth0 with : http://{app-url}/home
-    * Allowed Logout URLs in Auth0 with:   http://{app-url}/landing
+    * Allowed Callback URLs in Auth0 with : http://{bucket-name}.s3-website-{aws-region}.amazonaws.com/home
+    * Allowed Logout URLs in Auth0 with:   http://{bucket-name}.s3-website-{aws-region}.amazonaws.com/landing
 * Step 3: In your GitHub repo, make a copy of the `src/environments/environment-s3.ts` and update the 
     * redirectUri
     * logoutUrl
