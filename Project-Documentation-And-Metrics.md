@@ -4,6 +4,6 @@ This project uses the excellent [@appnest/readme](https://github.com/andreasbm/r
 
 To configure
 * README.md, please see [Customize README.md](https://github.com/FullStack-Templates/Angular-template/wiki/README.MD)
-* Code Coverage reports, please see [Code Coverage Reports](https://github.com/FullStack-Templates/Angular-template/wiki/Code-Coverage)
-* Code Quality reports, please see [Monitor Code Quality](https://github.com/FullStack-Templates/Angular-template/wiki/Monitor-Code-Quality)
-* Nodejs Dependency status, please see [Monitor Node.js dependencies](https://github.com/FullStack-Templates/Angular-template/wiki/Monitor-Node.js-dependencies)
+* Code Coverage reports and badges, please see [Code Coverage Reports](https://github.com/FullStack-Templates/Angular-template/wiki/Code-Coverage)
+* Code Quality reports and badges, please see [Monitor Code Quality](https://github.com/FullStack-Templates/Angular-template/wiki/Monitor-Code-Quality)
+* Nodejs Dependency status and badges, please see [Monitor Node.js dependencies](https://github.com/FullStack-Templates/Angular-template/wiki/Monitor-Node.js-dependencies)
