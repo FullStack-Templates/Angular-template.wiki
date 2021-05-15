@@ -12,3 +12,10 @@ To configure this badge, follow the below steps:
 * Replace the `img` with your GitHub repository details
   - url format : https://david-dm.org/$githubuser/$repo.svg
   - For e.g https://status.david-dm.org/dschacko/my-angular-s3-site.svg
+* Execute the below command to autogenerate the README.md file
+
+```console
+foo@bar:~$: npx @appnest/readme generate
+[readme] - A readme file was successfully generated at "README.md".
+```
+The README.md is now generated with your dependency badge and can be added to your github repository
