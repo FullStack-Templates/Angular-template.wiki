@@ -1,1 +1,1 @@
-[Deployment Options](https://github.com/FullStack-Templates/Angular-template/wiki)
+[Home](https://github.com/FullStack-Templates/Angular-template/wiki) | [Readme](https://github.com/FullStack-Templates/Angular-template#readme) | [Blog](https://www.todaystechnology.org/post/part-1-a-responsive-angular-app-with-openid-connect)
