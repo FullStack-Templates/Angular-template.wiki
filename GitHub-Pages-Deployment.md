@@ -19,3 +19,8 @@ This should create a `docs` folder with all the required files. Commit the files
 * Step 3: Publish the application
 
     Follow the instructions mentioned [here](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-your-github-pages-site-from-a-docs-folder-on-your-master-branch) to deploy the application to GitHub Pages. Please choose the `master` or `main` branch for step#4
+
+#### See below for sample configuration that deploys from the master branch's docs folder
+GitHub Pages Configuration           | 
+:-------------------------:|
+![](./docs/assets/images/Angular-test-login.png) ![](https://github.com/FullStack-Templates/Angular-template/blob/master/docs/assets/images/GitHubPages.png)
