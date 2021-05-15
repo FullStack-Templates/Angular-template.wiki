@@ -6,4 +6,4 @@ To configure
 * README.md, please see [Customize README.md](https://github.com/FullStack-Templates/Angular-template/wiki/README.MD)
 * Code Coverage reports, please see [Code Coverage Reports](https://github.com/FullStack-Templates/Angular-template/wiki/Code-Coverage)
 * Code Quality reports, please see [Monitor Code Quality](https://github.com/FullStack-Templates/Angular-template/wiki/Monitor-Code-Quality)
-* Dependency status, please see
+* Nodejs Dependency status, please see [Monitor Node.js dependencies](https://github.com/FullStack-Templates/Angular-template/wiki/Monitor-Node.js-dependencies)
