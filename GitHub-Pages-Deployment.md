@@ -1,5 +1,5 @@
 
-# GitHub Pages
+## GitHub Pages
 To host this project as a GitHub Pages website, follow the below steps:
 
 * Step 1: Update the `environment-github-pages.ts` file
