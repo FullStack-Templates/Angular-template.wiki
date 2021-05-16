@@ -10,6 +10,11 @@ This project uses Codecov to monitor code coverage metrics. To setup code covera
 
 ### Setup CodeCov badge 
 * Login to Codecov and head over to your project's settings --> Badges (see below)
+
+CodeCov Badge Urls           | 
+:-------------------------:|
+![](./docs/assets/images/Angular-test-login.png) ![](https://github.com/FullStack-Templates/Angular-template/blob/master/docs/assets/images/CodeCoverateBadge.png)
+
 * Copy the badge's url and image url
 * Open up the 'blueprint.json' file in the root of this repository
 * Locate the `codecov` badge id
