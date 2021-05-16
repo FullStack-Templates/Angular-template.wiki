@@ -22,5 +22,6 @@
   - environment-github-pages.ts
     - client id from Auth0
     - replace http://localhost:4200 with the GitHub Pages url
+* Commit and merge your code to the `master` or `main branch` . This should result in a deployment to either S3 or GitHub Pages
 * Step 5: To test
   - local : run `npm run start`
