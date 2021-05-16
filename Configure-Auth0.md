@@ -1,4 +1,4 @@
-## Configure Auth0
+### Configure Auth0
 * Step 1: Please see [this document](https://www.todaystechnology.org/post/part-2-a-responsive-angular-app-with-openid-connect) on how to register the Angular application with Auth0
 
 * Step 2: To test locally, add the below urls to application settings in Auth0
