@@ -14,4 +14,4 @@
     * logoutUrl
     * postLogoutRedirectUri
    with your with htpp://localhost:4200 or the S3 or github-pages url
-* Step 6: In the  `package.json`, modify or rename the `scripts build-prod-s3` script to use the new environment file created above. Use this script to create your optimized build bundle for production deployments
+* Step 5: In the  `package.json`, modify or rename the `scripts build-prod-s3` script to use the new environment file created above. Use this script to create your optimized build bundle for production deployments
