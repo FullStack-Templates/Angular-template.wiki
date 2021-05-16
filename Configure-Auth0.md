@@ -13,10 +13,14 @@
     * Allowed Callback URLs in Auth0 with : `http://{github-pages-url}/home`
     * Allowed Logout URLs in Auth0 with:   `http://{github-pages-url}/landing`
 
-* Step 4: In your GitHub repo, make a copy of the `src/environments/environment-s3.ts` and update the 
-    * redirectUri
-    * logoutUrl
-    * postLogoutRedirectUri
-   with your with htpp://localhost:4200 or the S3 or github-pages url
-
-* Step 5: In the  `package.json`, modify or rename the `scripts build-prod-s3` script to use the new environment file created above. Use this script to create your optimized build bundle for production deployments
+* Step 4: In your GitHub repo, modify the files under `src/environments`
+  - environment.ts 
+    - client id from Auth0
+  - environment-s3.ts
+    - client id from Auth0
+    - replace http://localhost:4200 with the S3 url
+  - environment-github-pages.ts
+    - client id from Auth0
+    - replace http://localhost:4200 with the GitHub Pages url
+* Step 5: To test
+  - local : run `npm run start`
