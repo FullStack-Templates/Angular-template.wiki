@@ -11,6 +11,9 @@ This project uses SonarCloud to monitor code coverage , quality gates and other 
 ### Setup project badge(s) 
 * Login to SonarCloud and head over to your project's settings --> Badges
 
+SonarCloud Badges           |  
+:-------------------------:|
+![](./docs/assets/images/SonarCloudBadges.png)  
 
 * Copy the badge's url and image url
 * Open up the [blueprint.json](https://github.com/FullStack-Templates/Angular-template/blob/master/blueprint.json) file in the root of this repository
