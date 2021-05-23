@@ -27,4 +27,4 @@ SonarCloud Badges           |
 foo@bar:~$: npx @appnest/readme generate
 [readme] - A readme file was successfully generated at "README.md".
 ```
-The README.md is now generated with your SonarCloud badge(s) and can be added to your github repository
+The `README.md` is now generated with your SonarCloud badge(s) and can be pushed to your github repository
