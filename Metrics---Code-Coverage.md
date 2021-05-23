@@ -13,7 +13,7 @@ This project uses SonarCloud to monitor code coverage , quality gates and other 
 
 
 * Copy the badge's url and image url
-* Open up the 'blueprint.json' file in the root of this repository
+* Open up the [blueprint.json](https://github.com/FullStack-Templates/Angular-template/blob/master/blueprint.json) file in the root of this repository
 * Locate the related badge id
 * Replace the `url` with your SonarCloud badge url
 * Replace the `img` with SonarCloud badge image url
