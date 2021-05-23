@@ -9,12 +9,13 @@ This project uses SonarCloud to monitor code coverage , quality gates and other 
 * Your next push to master will trigger the build workflow and upload code coverage metrics to SonarCloud
 
 ### Setup project badge(s) 
-* Login to SonarCloud and head over to your project's settings --> Badges
+* Login to SonarCloud and head over to your project's settings --> Get Project Badges as shown below
 
 SonarCloud Badges           |  
 :-------------------------:|
-![](./docs/assets/images/SonarCloudBadges.png)  
+![](https://github.com/FullStack-Templates/Angular-template/blob/master/docs/assets/images/SonarCloudBadges.png)  
 
+* Choose the badge you wish to display on your `README.md` page
 * Copy the badge's url and image url
 * Open up the [blueprint.json](https://github.com/FullStack-Templates/Angular-template/blob/master/blueprint.json) file in the root of this repository
 * Locate the related badge id
