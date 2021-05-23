@@ -1,6 +1,6 @@
 ### Setting up Code Coverage
 
-This project uses SonarCloud to monitor code coverage , quality gates and other related metrics. To setup code coverage, please follow the below steps:
+This project uses SonarCloud to monitor code coverage , quality gates and other related metrics. To setup monitoring, please follow the below steps:
 
 * Signup for a free account at [SonarCloud](https://sonarcloud.io/) for open source projects. Choose GitHub as your Code Host.
 * Choose the repository you wish to monitor
