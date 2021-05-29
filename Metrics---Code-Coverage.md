@@ -4,7 +4,7 @@ This project uses SonarCloud to monitor code coverage , quality gates and other 
 
 * Signup for a free account at [SonarCloud](https://sonarcloud.io/) for open source projects. Choose GitHub as your Code Host.
 * Choose the repository you wish to monitor
-* Follow the instructions to setup CI/CD choosing CircleCI as your CI provider
+* Follow the instructions to setup CI/CD choosing GitHub as your CI provider
 * Head over to your GitHub repository and create a secret named `SONAR_TOKEN` and save the token
 * Your next push to master will trigger the build workflow and upload code coverage metrics to SonarCloud
 
