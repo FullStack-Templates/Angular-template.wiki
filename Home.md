@@ -1,12 +1,13 @@
-# Configure the project
+## Configure the project
 
 The below sections provide guidance on configuring this project as per your needs
 
-### Customize the project's documentation
+#### Customize the project's documentation
+
 
 To customize this project's documentation, please see [Project Documentation And Metrics](https://github.com/FullStack-Templates/Angular-template/wiki/Project-Documentation-And-Metrics)
 
-### Angular Hosting Options
+#### Angular Hosting Options
 
 This project can be configured to be hosted as either:
 1. [A GitHub Pages site](https://github.com/FullStack-Templates/Angular-template/wiki/GitHub-Pages-Deployment)
